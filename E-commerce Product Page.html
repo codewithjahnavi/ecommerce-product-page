@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page</title>
+  <style>
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    .navbar {
+      background: #222;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .search-box input {
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+      width: 200px;
+    }
+    .nav-icons i {
+      margin-left: 15px;
+      cursor: pointer;
+    }
+   .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .product-img img {
+      width: 300px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .product-details {
+      flex: 1;
+    }
+
+    .product-title {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 22px;
+      color: green;
+      margin: 10px 0;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: gray;
+      margin-left: 10px;
+    }
+
+    .rating {
+      color: orange;
+      margin: 10px 0;
+    }
+
+    .description {
+      margin: 10px 0;
+      line-height: 1.5;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-right: 10px;
+    }
+
+    .cart {
+      background: #ff9900;
+      color: white;
+    }
+
+    .buy {
+      background: #fb641b;
+      color: white;
+    }
+
+    .btn:hover {
+      opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .product-img img {
+        width: 100%;
+      }
+      <div class="product-img">
+  <span class="badge">50% OFF</span>
+  <img src="your-image.jpg" alt="">
+</div>
+    }
+    .product-img {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+.product-img {
+  position: relative;
+}
+.product-details {
+  position: relative;
+}
+
+.wishlist {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.wishlist:hover{
+    color:#f5f5f5;
+    opacity: 1.0s
+;
+}
+.wishlist.active {
+      color: red;
+    }
+</style>
+</head>
+<body>
+</style>
+  </head>
+<body>
+</div>
+<div class="navbar">
+    <div class="logo">MyShop</div>
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+    </div>
+    <div class="nav-icons">
+      <i class="fa fa-user"></i>
+      <i class="fa fa-shopping-cart"></i>
+    </div>
+  </div>
+  <div class="container">
+    <div class="product-img">
+  <span class="badge">50% OFF</span>
+      <img src="https://m.media-amazon.com/images/I/614Hd3JaGOL._SX522_.jpg" alt="Product Image">
+    </div>
+ <div class="product-details">
+      <div class="product-title">Wireless Bluetooth Headphones</div>
+      <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+    <div class="price">₹1,499 <span class="old-price">₹2,999</span></div>
+    <div class="description">
+        High-quality wireless headphones with noise cancellation, long battery life, and comfortable design. Perfect for music and calls.
+    </div>
+    <button class="btn cart">Add to Cart</button>
+      <button class="btn buy">Buy Now</button>
+      <div class="wishlist">❤️</div>
+    </div>
+  </div>
+  <script>
+    function toggleWishlist(el) {
+      el.classList.toggle("active");
+    }
+  </script>
+  <div class="container">
+    <div class="product-img">
+        <span class="badge">30% OFF</span>
+      <img src="https://m.media-amazon.com/images/I/61mgHX6gz3L._SX679_.jpg" alt="Product Image">
+    </div>
+<div class="product-details">
+    <div class="product-title">Stopwatch Timer</div>
+    <div class="rating">⭐⭐⭐⭐☆ (4.0)</div>
+    <div class="price">₹199 <span class="old-price">₹499</span></div>
+<div class="description">
+      Features a clear,easy-to-read 24-hour digital display for precise time tracking and countdown functionality.
+    </div>
+ <button class="btn cart">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+    <div class="wishlist">❤️</div>
+  </div>
+</div>
+</div>
+<div class="container">
+<div class="product-img">
+    <span class="badge">50% OFF</span>
+<img src="https://m.media-amazon.com/images/I/71R1R4eYuzL._SX679_.jpg" alt="Product Image">
+</div>
+<div class="product-details">
+    <div class="product-title">Cleaning Cloth</div>  
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+  <div class="price">₹249 <span class="old-price">₹499</span></div>
+  <div class="description">
+    Safari Pentagon Pro 8 Wheels 66cm Medium Size Trolley Bag, Hard Case Polypropylene, 360º Wheeling Check in Luggage, Suitcase for T Luxury Beige
+    </div>
+  <button class="btn cart">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+    <div class="wishlist">❤️</div>
+    </div>
+    </div>
+<div class="container">
+  <div class="product-img">
+    <span class="badge">20% OFF</span>
+    <img src="https://m.media-amazon.com/images/I/41KuRShR97L._SL1200_.jpg" alt="Product Image">
+  </div>
+<div class="product-details">
+  <div class="product-title">Optical Mouse</div>
+<div class="rating">⭐⭐⭐⭐☆ (4.0)</div>
+<div class="price">₹279 <span class="old-price">₹599</span></div>
+<div class="description">
+    Enjoy upto 10-meter wireless connection with the Toad 23 wireless mouse's tiny plug-and-forget wireless. 
+  </div>
+<button class="btn cart">Add to Cart</button>
+<button class="btn buy">Buy Now</button>
+<div class="wishlist">❤️</div>
+</div>
+</div>
+<div class="container">
+  <div class="product-img">
+    <span class="badge">65% OFF</span>
+    <img src="https://m.media-amazon.com/images/I/61+QSQmNd9L._SX679_.jpg" alt="Product Image">
+  </div>
+<div class="product-details">
+  <div class="product-title">Sunglasses</div>
+<div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+<div class="price">₹2099 <span class="old-price">₹6000</span></div>
+<div class="description">
+  John Jacobs Collection features some of the most stylish and trendy sunglasses for men and women. Available in a variety of colours and shapes, it ensures you always stand out with your unique style.
+  Polarized and 100% UV Protection (UV 400) 
+  </div>
+<button class="btn cart">Add to Cart</button>
+<button class="btn buy">Buy Now</button>
+<div class="wishlist">❤️</div>
+</div>
+</div>
+<div class="container">
+<div class="product-img">
+    <span class="badge">10% OFF</span>
+<img src="https://m.media-amazon.com/images/I/41K6IQJidbL._SY300_SX300_QL70_FMwebp_.jpg" alt="Product Image">
+</div>
+<div class="product-details">
+    <div class="product-title">Power Bank</div>  
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+  <div class="price">₹515 <span class="old-price">₹1,999</span></div>
+  <div class="description">
+      High-capacity daily backup power : This 10000mAh powerbank delivers dependable charging support for smartphones and accessories, making it practical powerbank for everyday work,travel.
+    </div>
+  <button class="btn cart">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+    <div class="wishlist">❤️</div>
+    </div>
+    </div>
+    <div class="container">
+<div class="product-img">
+    <span class="badge">15% OFF</span>
+<img src="https://m.media-amazon.com/images/I/51wqZYWGr+L._SX522_.jpg" alt="Product Image">
+</div>
+<div class="product-details">
+    <div class="product-title">Simple Facewash</div>  
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+  <div class="price">₹247 <span class="old-price">₹500</span></div>
+  <div class="description">
+    Simple Kind To Skin Refreshing Facial Wash 150 ml | 100% Soap-Free Facewash that doesn't dry out your skin| For All Skin Types
+    </div>
+  <button class="btn cart">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+    <div class="wishlist">❤️</div>
+    </div>
+    </div>
+    <div class="container">
+<div class="product-img">
+    <span class="badge">25% OFF</span>
+<img src="https://m.media-amazon.com/images/I/61mV5TPk04L._SL1500_.jpg" alt="Product Image">
+</div>
+<div class="product-details">
+    <div class="product-title">Trolley Bag</div>  
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+  <div class="price">₹2,500 <span class="old-price">₹5000</span></div>
+  <div class="description">
+    Safari Pentagon Pro 8 Wheels 66cm Medium Size Trolley Bag, Hard Case Polypropylene, 360º Wheeling Check in Luggage, Suitcase for Travel, Trolley Bags for Travel, Luxury Beige
+    </div>
+  <button class="btn cart">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+    <div class="wishlist">❤️</div>
+    </div>
+    </div>
+    <div class="container">
+<div class="product-img">
+    <span class="badge">10% OFF</span>
+<img src="https://m.media-amazon.com/images/I/81rjyBm+UYL._SY466_.jpg" alt="Product Image">
+</div>
+<div class="product-details">
+    <div class="product-title">Amma Dairy lo Konni Pagelu</div>  
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+  <div class="price">₹249 <span class="old-price">₹800</span></div>
+  <div class="description">
+    Tell me something... has anyone ever written you a letter before? Be it a love letter or just an ordinary one. Or, for that matter, have *you* ever written one? I am a simple soul who believes that a letter is born the moment we neatly arrange the words we speak every day and set them down on paper. For some reason—perhaps right this very moment—I felt an urge to share a love story with you; so, without even knowing whether you have the habit of reading letters or not, I am writing this to you now.
+    </div>
+  <button class="btn cart">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+    <div class="wishlist">❤️</div>
+    </div>
+    </div>
+    <div class="container">
+<div class="product-img">
+    <span class="badge">22% OFF</span>
+<img src="https://m.media-amazon.com/images/I/71pel-q0K5L._SX522_.jpg" alt="Product Image">
+</div>
+<div class="product-details">
+    <div class="product-title">Multicolor Unicorn Soft Toy</div>  
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+  <div class="price">₹699 <span class="old-price">₹899</span></div>
+  <div class="description">
+    THE PRETTIEST UNICORN: Adorably cute 32cm plush unicorn stuffed animal with soft fur, rainbow mane, embroidered eyes and sparkly horns.
+    </div>
+  <button class="btn cart">Add to Cart</button>
+    <button class="btn buy">Buy Now</button>
+    <div class="wishlist">❤️</div>
+    </div>
+    </div>
+  </body>
+</html>
